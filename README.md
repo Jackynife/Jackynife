@@ -51,7 +51,27 @@ The current prototype explores:
 - progressive web application installation;
 - browser simulation and automated testing.
 
-LUMI Bus Guidance is an active prototype under development and real-world testing.
+### Current engineering milestone
+
+The first controlled MVP workflow is now being validated on the **IC9556 Queenstown → Christchurch corridor**.
+
+Recent development work includes:
+
+- hardening Service Worker installation and offline updates;
+- protecting the previous working offline version when an update fails;
+- aligning the passenger journey, route progression and simulator around the same operational stop sequence;
+- correcting the passenger progression from Omarama directly to Twizel;
+- separating operational passenger stops from conditional timetable locations;
+- redesigning the internal Dev Suite so the passenger application remains the single source of truth;
+- adding a guided, step-by-step IC9556 testing workflow;
+- adding live readiness checks before artificial route simulation can begin;
+- locking unsafe simulation controls while a route test is running;
+- simulating GPS and internet availability without overwriting the passenger journey;
+- adding automated regression tests for offline caching, route alignment, stop alerts, journey UI and responsive layouts.
+
+The current focus is controlled corridor testing, offline reliability, real-device validation and improving the clarity of the passenger experience.
+
+LUMI Bus Guidance remains an active prototype under development. It is not affiliated with or endorsed by InterCity or any transport operator.
 
 ## 👁️ LUMI OCO
 
